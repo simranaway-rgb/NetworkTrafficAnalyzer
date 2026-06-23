@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+/* Statistics Cards */
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    margin: 20px auto;
+    width: 85%;
+}
+
+.stat-card {
+    width: 180px;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #e5e5e5;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Lists */
+
+ul {
+    text-align: left;
+    display: inline-block;
+}
+
+.log-box {
+    height: 300px;
+    overflow-y: scroll;
+    text-align: left;
+    background-color: #f8f8f8;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.log-box p {
+    margin: 5px 0;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+.report-box {
+    text-align: left;
+    background-color: #f8f8f8;
+    padding: 15px;
+    border: 1px solid #ddd;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}

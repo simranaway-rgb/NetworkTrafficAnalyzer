@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="refresh" content="3">
+
+    <title>Network Traffic Analyzer Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Network Traffic Analyzer Dashboard</h1>
+
+    <!-- Statistics Cards -->
+
+    <div class="stats-container">
+
+        <div class="card stat-card">
+            <h3>Total Packets</h3>
+            <p>{{ stats.total_packets }}</p>
+        </div>
+
+        <div class="card stat-card">
+            <h3>TCP Packets</h3>
+            <p>{{ stats.tcp }}</p>
+        </div>
+
+        <div class="card stat-card">
+            <h3>UDP Packets</h3>
+            <p>{{ stats.udp }}</p>
+        </div>
+
+        <div class="card stat-card">
+            <h3>ICMP Packets</h3>
+            <p>{{ stats.icmp }}</p>
+        </div>
+
+    </div>
+
+    <!-- Top Talkers -->
+
+    <h2>Top Talkers</h2>
+
+    <div class="card">
+
+        <table>
+
+            <tr>
+                <th>IP Address</th>
+                <th>Packets</th>
+            </tr>
+
+            {% for ip, count in talkers %}
+
+            <tr>
+                <td>{{ ip }}</td>
+                <td>{{ count }}</td>
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+    <!-- Live Alerts -->
+
+    <h2>Live Alerts</h2>
+
+    <div class="card">
+
+        {% if alerts %}
+
+        <ul>
+
+            {% for alert in alerts %}
+
+            <li>{{ alert }}</li>
+
+            {% endfor %}
+
+        </ul>
+
+        {% else %}
+
+        <p>No alerts detected.</p>
+
+        {% endif %}
+
+    </div>
+
+    <!-- Recent Packets -->
+
+    <h2>Recent Packets</h2>
+
+    <div class="card">
+
+        <table>
+
+            <tr>
+                <th>Time</th>
+                <th>Source IP</th>
+                <th>Destination IP</th>
+                <th>Protocol</th>
+                <th>Port</th>
+            </tr>
+
+            {% for packet in recent_packets %}
+
+            <tr>
+                <td>{{ packet.time }}</td>
+                <td>{{ packet.src }}</td>
+                <td>{{ packet.dst }}</td>
+                <td>{{ packet.protocol }}</td>
+                <td>{{ packet.port }}</td>
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+    <h2>Traffic Logs</h2>
+
+<div class="card">
+
+    {% if logs %}
+
+        <div class="log-box">
+
+            {% for log in logs %}
+
+                <p>{{ log }}</p>
+
+            {% endfor %}
+
+        </div>
+
+    {% else %}
+
+        <p>No logs available.</p>
+
+    {% endif %}
+
+</div>
+
+<h2>Generated Report</h2>
+
+<div class="card">
+
+    <pre class="report-box">
+{{ report_content }}
+    </pre>
+
+</div>
+
+<h2>Protocol Distribution Graph</h2>
+
+<div class="card">
+
+   <img
+    src="{{ url_for('static', filename='protocol_distribution.png') }}?{{ stats.total_packets }}"
+    alt="Protocol Distribution"
+    width="700">
+
+</div>
+
+</body>
+
+</html>
