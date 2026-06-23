@@ -186,3 +186,66 @@ Cybersecurity Enthusiast | Network Security | Ethical Hacking | Python Developme
 ## Disclaimer
 
 This project is intended for educational and authorized network monitoring purposes only.
+
+## Cybersecurity Skills Demonstrated
+
+### Network Security
+- Packet Capture and Analysis
+- Network Traffic Monitoring
+- Protocol Inspection (TCP, UDP, ICMP)
+- Service Identification
+- Network Reconnaissance Detection
+
+### Security Monitoring
+- Real-Time Traffic Analysis
+- Alert Generation
+- Suspicious Activity Detection
+- Top Talkers Analysis
+- Traffic Logging and Reporting
+
+### Blue Team Concepts
+- Network Visibility
+- Security Monitoring
+- Traffic Baseline Analysis
+- Event Logging
+- Detection Engineering Fundamentals
+
+### Tools & Technologies
+- Python
+- Scapy
+- Flask
+- Matplotlib
+- Wireshark
+- Nmap
+- Git
+- GitHub
+- HTML/CSS
+
+### Software Development Skills
+- Backend Development
+- Data Visualization
+- Dashboard Development
+- Log Management
+- Report Generation
+- Version Control (Git)
+
+### Practical Cybersecurity Concepts
+- Packet Sniffing
+- Network Enumeration
+- Traffic Profiling
+- Port-Based Service Detection
+- Network Monitoring Automation
+
+---
+
+## Key Learning Outcomes
+
+Through this project, I gained hands-on experience in:
+
+- Capturing and analyzing live network traffic
+- Working with network protocols (TCP, UDP, ICMP)
+- Developing security monitoring solutions using Python
+- Building web-based dashboards for security data visualization
+- Implementing logging, alerting, and reporting mechanisms
+- Using industry-standard tools such as Wireshark and Nmap
+- Applying network security and traffic analysis concepts in a practical environment
